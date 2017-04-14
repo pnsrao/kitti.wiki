@@ -1,6 +1,7 @@
 Current aim is to correlate the velodyne LIDAR data with the images. For this:
 * Work with a couple of files, for eg:, drive_0017, in http://www.cvlibs.net/datasets/kitti/raw_data.php
 * Download the [python tools](https://github.com/utiasSTARS/pykitti) to parse the raw datasets
+  * Additional python libraries (numpy, pyplot etc) may need to be installed as needed.
 * See Figure 4 in the [paper](http://www.cvlibs.net/publications/Geiger2013IJRR.pdf) for explanation about the directory structure of the extracted zip file
   * We want to correlate the data in the velodyne_points directory with images in any of the 4 image directories.
   * Note that the 4 images are from 4 different cameras but have very similar images. For rough correlations, we can look at any of the 4 images.
