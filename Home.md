@@ -17,5 +17,5 @@ It is easy to change the script
 * to change the frame number indexing to look at any of the 100+ frames
 * to change the velodyne subsampling to look at more data if necessary.
 
-Aim: 
+Objective: 
 > Visualize the velodyne data and correlate it against the corresponding image from the cameras. For eg:, if we see a car ahead in the intersection in drive_0017 file, the velodyne data must somehow show the same car ahead of you with appropriate `x,y,z` distance measurements.
